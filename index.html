@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyun Bilinçli Kullanımı</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">SUBILINCI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#home">ANASAYFA</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#about">HAKKIMIZDA</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown">
+                            BİLGİLENDİRİCİ
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#tips">Su Tasarrufu İpuçları</a></li>
+                            <li><a class="dropdown-item" href="#facts">Su Hakkında Gerçekler</a></li>
+                            <li><a class="dropdown-item" href="#calculator">Su Ayak İzi Hesaplama</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown">
+                            ETKİLEŞİMLİ
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#quiz">Su Bilinci Testi</a></li>
+                            <li><a class="dropdown-item" href="#map">Harita/İstatistik</a></li>
+                            <li><a class="dropdown-item" href="#contribute">Katkıda Bulun</a></li>
+                        </ul>
+                            </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown">
+                            MEDYA
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#gallery">Galeri/Videolar</a></li>
+                            <li><a class="dropdown-item" href="#blog">Blog/Haberler</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="water-drop">
+            <div class="drop">💧</div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Suyun Bilinçli Kullanımı</h1>
+                    <p class="lead mb-4">Su kaynaklarımızı korumak ve gelecek nesillere temiz su bırakmak için bilinçli su kullanımı öğrenelim. Su tasarrufu yaparak hem çevreyi koruyor hem de ekonomik fayda sağlıyoruz.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#tips" class="btn btn-outline-light btn-lg">Su Tasarrufu İpuçları</a>
+                        <a href="#quiz" class="btn btn-outline-light btn-lg">Su Bilinci Testi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 fw-bold mb-4">Hakkımızda</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
+                                <h4>Misyonumuz</h4>
+                                <p>Su kaynaklarının korunması ve bilinçli su kullanımı konusunda toplumsal farkındalık yaratmak.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-eye fa-3x text-primary mb-3"></i>
+                                <h4>Vizyonumuz</h4>
+                                <p>Gelecek nesillere temiz ve sürdürülebilir su kaynakları bırakan bir toplum oluşturmak.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-heart fa-3x text-primary mb-3"></i>
+                                <h4>Değerlerimiz</h4>
+                                <p>Sürdürülebilirlik, bilinçlendirme, işbirliği ve çevresel sorumluluk temel değerlerimizdir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Su Tasarrufu İpuçları -->
+    <section id="tips" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Su Tasarrufu İpuçları</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-home fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Evde Tasarruf</h5>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Muslukları kapatın</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Kısa duşlar alın</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Bulaşık makinesi kullanın</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su kaçaklarını önleyin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-briefcase fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">İşte Tasarruf</h5>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Su filtreleri kullanın</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su geri dönüşümü</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Enerji tasarruflu cihazlar</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su izleme sistemleri</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-graduation-cap fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Okulda Tasarruf</h5>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Su bilinci eğitimi</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su tasarrufu projeleri</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su izleme kulüpleri</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Çevre dostu alışkanlıklar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Su Hakkında Gerçekler -->
+    <section id="facts" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Su Hakkında Gerçekler</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-primary mb-3">Türkiye Su Durumu</h4>
+                            <div class="row text-center">
+                                <div class="col-4">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-danger">1,400</h3>
+                                        <small>m³/kişi/yıl</small>
+                                        <p class="small mt-2">Su stresi sınırı</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-warning">1,200</h3>
+                                        <small>m³/kişi/yıl</small>
+                                        <p class="small mt-2">Mevcut durum</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-info">%40</h3>
+                                        <small>Kayıp</small>
+                                        <p class="small mt-2">Su şebekesi</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-primary mb-3">Dünya Su Durumu</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-globe text-primary me-2"></i>Dünya nüfusunun %40'ı su stresi yaşıyor</li>
+                                <li class="mb-2"><i class="fas fa-tint text-primary me-2"></i>2050'de 5.7 milyar kişi su kıtlığı yaşayacak</li>
+                                <li class="mb-2"><i class="fas fa-industry text-primary me-2"></i>Sanayi %22 su kullanıyor</li>
+                                <li class="mb-2"><i class="fas fa-seedling text-primary me-2"></i>Tarım %70 su kullanıyor</li>
+                                <li class="mb-2"><i class="fas fa-home text-primary me-2"></i>Evsel kullanım %8 su kullanıyor</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Su Ayak İzi Hesaplama -->
+    <section id="calculator" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Su Ayak İzi Hesaplama</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <form id="waterCalculator">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Günlük Duş Süresi (dakika)</label>
+                                        <input type="number" class="form-control" id="showerTime" value="10" min="1" max="60">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Günlük Bulaşık Yıkama</label>
+                                        <select class="form-select" id="dishwashing">
+                                            <option value="machine">Bulaşık Makinesi</option>
+                                            <option value="hand">Elde Yıkama</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Çamaşır Yıkama (haftalık)</label>
+                                        <input type="number" class="form-control" id="laundry" value="3" min="1" max="20">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Su Tasarrufu Önlemleri</label>
+                                        <select class="form-select" id="savingMeasures">
+                                            <option value="none">Yok</option>
+                                            <option value="some">Bazıları</option>
+                                            <option value="most">Çoğu</option>
+                                            <option value="all">Hepsi</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="text-center mt-4">
+                                    <button type="button" class="btn btn-primary btn-lg" onclick="calculateWaterFootprint()">
+                                        <i class="fas fa-calculator me-2"></i>Su Ayak İzimi Hesapla
+                                    </button>
+                                </div>
+                            </form>
+                            <div id="result" class="mt-4 text-center" style="display: none;">
+                                <div class="alert alert-info">
+                                    <h4>Su Ayak İziniz</h4>
+                                    <h2 id="waterFootprint" class="text-primary"></h2>
+                                    <p id="waterMessage"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Su Bilinci Testi -->
+    <section id="quiz" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Su Bilinci Testi</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div id="quizContainer">
+                                <div id="quizQuestion" class="mb-4">
+                                    <h4 id="questionText"></h4>
+                                    <div id="quizOptions" class="mt-3"></div>
+                                </div>
+                                <div class="text-center">
+                                    <button id="nextBtn" class="btn btn-primary" onclick="nextQuestion()" style="display: none;">
+                                        Sonraki Soru <i class="fas fa-arrow-right ms-2"></i>
+                                    </button>
+                                    <button id="startBtn" class="btn btn-success btn-lg" onclick="startQuiz()">
+                                        <i class="fas fa-play me-2"></i>Teste Başla
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="quizResult" class="text-center mt-4" style="display: none;">
+                                <div class="alert alert-success">
+                                    <h4>Tebrikler!</h4>
+                                    <h2 id="quizScore" class="text-primary"></h2>
+                                    <p id="quizMessage"></p>
+                                    <button class="btn btn-outline-primary" onclick="restartQuiz()">Tekrar Dene</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harita/İstatistik -->
+    <section id="map" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Su Kaynakları Durumu</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-primary mb-3">Türkiye Baraj Doluluk Oranları</h4>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span>İstanbul</span>
+                                    <span>%65</span>
+                                </div>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-success" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span>Ankara</span>
+                                    <span>%42</span>
+                                </div>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-warning" style="width: 42%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span>İzmir</span>
+                                    <span>%38</span>
+                                </div>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-danger" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span>Antalya</span>
+                                    <span>%71</span>
+                                </div>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-success" style="width: 71%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-primary mb-3">Su Kalitesi İndeksi</h4>
+                            <div class="row text-center">
+                                <div class="col-6 mb-3">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-success">85</h3>
+                                        <small>İçme Suyu</small>
+                                        <p class="small mt-2">Kalite Skoru</p>
+                                    </div>
+                                </div>
+                                <div class="col-6 mb-3">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-warning">62</h3>
+                                        <small>Yeraltı Suyu</small>
+                                        <p class="small mt-2">Kalite Skoru</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-info">78</h3>
+                                        <small>Yüzey Suyu</small>
+                                        <p class="small mt-2">Kalite Skoru</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="border rounded p-3">
+                                        <h3 class="text-danger">45</h3>
+                                        <small>Atık Su</small>
+                                        <p class="small mt-2">Arıtma Oranı</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Katkıda Bulun -->
+    <section id="contribute" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Katkıda Bulun</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-donate fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Bağış Yap</h5>
+                            <p class="card-text">Su tasarrufu projelerine maddi destek sağlayın.</p>
+                            <div class="mb-3">
+                                <span class="text-muted">Bağış seçenekleri yakında...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-hands-helping fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Gönüllü Ol</h5>
+                            <p class="card-text">Su tasarrufu kampanyalarında gönüllü çalışın.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Eğitim programları</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Bilinçlendirme kampanyaları</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su izleme projeleri</li>
+                            </ul>
+                            <span class="text-muted">Gönüllülük formu yakında...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Topluluk Etkinlikleri</h5>
+                            <p class="card-text">Yerel su tasarrufu etkinliklerine katılın.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Su tasarrufu yarışmaları</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Çevre temizlik günleri</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Su bilinci seminerleri</li>
+                            </ul>
+                            <span class="text-muted">Etkinlik takvimi yakında...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri/Videolar -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Galeri & Videolar</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/MJbE8eHZ7aI" 
+                                    title="Su Tasarrufu Eğitimi" 
+                                    allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Su Tasarrufu Eğitimi</h5>
+                            <p class="card-text">Su tasarrufu konusunda kapsamlı eğitim videosu.</p>
+                            <a href="https://www.youtube.com/watch?v=MJbE8eHZ7aI" target="_blank" class="btn btn-outline-primary">
+                                <i class="fab fa-youtube me-2"></i>YouTube'da İzle
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/Nmtl7uEmJO4" 
+                                    title="Su Tasarrufu ve Çevre Koruma" 
+                                    allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Su Tasarrufu ve Çevre Koruma</h5>
+                            <p class="card-text">Su tasarrufu ve çevre koruma konularında bilgilendirici video.</p>
+                            <a href="https://www.youtube.com/watch?v=Nmtl7uEmJO4" target="_blank" class="btn btn-outline-primary">
+                                <i class="fab fa-youtube me-2"></i>YouTube'da İzle
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Haberler -->
+    <section id="blog" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-center mb-5">Blog & Haberler</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-primary me-2">Kompozisyon</span>
+                                <small class="text-muted">23 Ocak 2021</small>
+                            </div>
+                            <h5 class="card-title">Su İle İlgili Kompozisyon ve Yazı</h5>
+                            <p class="card-text">Su tasarrufu, suyun önemi ve su kirliliği konularında kapsamlı kompozisyon örnekleri. Su hayattır ve vazgeçilmez kaynağımızdır.</p>
+                            <a href="https://derskaynak.com/su-ile-ilgili-kompozisyon-ve-yazi-su-tasarrufu-suyun-onemi-ve-su-kirliligi/" target="_blank" class="btn btn-outline-primary">Devamını Oku</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-success me-2">Eğitim</span>
+                                <small class="text-muted">23 Ocak 2021</small>
+                            </div>
+                            <h5 class="card-title">Su Tasarrufu İle İlgili Kompozisyon</h5>
+                            <p class="card-text">Su tasarrufunun önemi ve nasıl yapılacağı konusunda detaylı bilgiler. Suyun bilinçli kullanımı için pratik öneriler.</p>
+                            <a href="https://derskaynak.com/su-ile-ilgili-kompozisyon-ve-yazi-su-tasarrufu-suyun-onemi-ve-su-kirliligi/" target="_blank" class="btn btn-outline-primary">Devamını Oku</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-info me-2">Çevre</span>
+                                <small class="text-muted">23 Ocak 2021</small>
+                            </div>
+                            <h5 class="card-title">Su Kirliliği İle İlgili Kompozisyon</h5>
+                            <p class="card-text">Su kirliliğinin nedenleri, zararları ve çözüm yolları hakkında bilgilendirici yazı. Çevre koruma için önemli bilgiler.</p>
+                            <a href="https://derskaynak.com/su-ile-ilgili-kompozisyon-ve-yazi-su-tasarrufu-suyun-onemi-ve-su-kirliligi/" target="_blank" class="btn btn-outline-primary">Devamını Oku</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-warning me-2">Özel Gün</span>
+                                <small class="text-muted">23 Ocak 2021</small>
+                            </div>
+                            <h5 class="card-title">22 Mart Dünya Su Günü Kompozisyonu</h5>
+                            <p class="card-text">Dünya Su Günü'nün önemi ve su kaynaklarının korunması konusunda bilgilendirici yazı. Su bilinci için önemli bir gün.</p>
+                            <a href="https://derskaynak.com/su-ile-ilgili-kompozisyon-ve-yazi-su-tasarrufu-suyun-onemi-ve-su-kirliligi/" target="_blank" class="btn btn-outline-primary">Devamını Oku</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h5 class="fw-bold">SUBILINCI</h5>
+                    <p class="mb-0">Suyun bilinçli kullanımı için birlikte çalışıyoruz.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-icons">
+                        <a href="#" class="text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation to cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Su Ayak İzi Hesaplama Fonksiyonu
+        function calculateWaterFootprint() {
+            const showerTime = parseInt(document.getElementById('showerTime').value);
+            const dishwashing = document.getElementById('dishwashing').value;
+            const laundry = parseInt(document.getElementById('laundry').value);
+            const savingMeasures = document.getElementById('savingMeasures').value;
+
+            // Hesaplama formülü (basit bir yaklaşım)
+            let dailyWater = 0;
+            
+            // Duş suyu (dakika başına 10 litre)
+            dailyWater += showerTime * 10;
+            
+            // Bulaşık yıkama
+            if (dishwashing === 'machine') {
+                dailyWater += 15; // Makine daha az su kullanır
+            } else {
+                dailyWater += 40; // Elde yıkama daha fazla su kullanır
+            }
+            
+            // Çamaşır (haftalık, günlük ortalama)
+            dailyWater += (laundry * 50) / 7;
+            
+            // Tasarruf önlemleri
+            const savingMultiplier = {
+                'none': 1.0,
+                'some': 0.8,
+                'most': 0.6,
+                'all': 0.4
+            };
+            
+            dailyWater *= savingMultiplier[savingMeasures];
+            
+            // Sonucu göster
+            const resultDiv = document.getElementById('result');
+            const footprintDiv = document.getElementById('waterFootprint');
+            const messageDiv = document.getElementById('waterMessage');
+            
+            footprintDiv.textContent = Math.round(dailyWater) + ' litre/gün';
+            
+            let message = '';
+            if (dailyWater < 100) {
+                message = 'Mükemmel! Su tasarrufu konusunda çok bilinçlisiniz.';
+            } else if (dailyWater < 150) {
+                message = 'İyi! Su tasarrufu konusunda bilinçlisiniz, ancak daha da iyileştirebilirsiniz.';
+            } else if (dailyWater < 200) {
+                message = 'Orta seviye. Su tasarrufu konusunda daha dikkatli olabilirsiniz.';
+            } else {
+                message = 'Su tasarrufu konusunda daha bilinçli olmanız gerekiyor.';
+            }
+            
+            messageDiv.textContent = message;
+            resultDiv.style.display = 'block';
+        }
+
+        // Quiz Fonksiyonları
+        let currentQuestion = 0;
+        let score = 0;
+        const questions = [
+            {
+                question: "Günlük duş süreniz ne kadar olmalıdır?",
+                options: ["5 dakika", "10 dakika", "15 dakika", "20 dakika"],
+                correct: 0
+            },
+            {
+                question: "Bulaşık yıkarken hangi yöntem daha az su kullanır?",
+                options: ["Elde yıkama", "Bulaşık makinesi", "İkisi de aynı", "Fark etmez"],
+                correct: 1
+            },
+            {
+                question: "Musluktan akan suyu ne zaman kapatmalısınız?",
+                options: ["Hiç kapatmam", "Diş fırçalarken", "Sadece duşta", "Her zaman"],
+                correct: 1
+            },
+            {
+                question: "Su tasarrufu için en etkili yöntem hangisidir?",
+                options: ["Su kaçaklarını önlemek", "Kısa duşlar", "Su filtreleri", "Hepsi"],
+                correct: 3
+            },
+            {
+                question: "Türkiye'de kişi başına düşen su miktarı ne kadardır?",
+                options: ["1,200 m³/yıl", "2,000 m³/yıl", "3,000 m³/yıl", "5,000 m³/yıl"],
+                correct: 0
+            }
+        ];
+
+        function startQuiz() {
+            document.getElementById('startBtn').style.display = 'none';
+            document.getElementById('quizQuestion').style.display = 'block';
+            showQuestion();
+        }
+
+        function showQuestion() {
+            const question = questions[currentQuestion];
+            document.getElementById('questionText').textContent = question.question;
+            
+            const optionsDiv = document.getElementById('quizOptions');
+            optionsDiv.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'btn btn-outline-primary me-2 mb-2';
+                button.textContent = option;
+                button.onclick = () => selectAnswer(index);
+                optionsDiv.appendChild(button);
+            });
+        }
+
+        function selectAnswer(selectedIndex) {
+            const question = questions[currentQuestion];
+            if (selectedIndex === question.correct) {
+                score++;
+            }
+            
+            currentQuestion++;
+            
+            if (currentQuestion < questions.length) {
+                showQuestion();
+            } else {
+                showQuizResult();
+            }
+        }
+
+        function showQuizResult() {
+            document.getElementById('quizContainer').style.display = 'none';
+            document.getElementById('quizResult').style.display = 'block';
+            
+            const percentage = Math.round((score / questions.length) * 100);
+            document.getElementById('quizScore').textContent = percentage + '%';
+            
+            let message = '';
+            if (percentage >= 80) {
+                message = 'Harika! Su tasarrufu konusunda çok bilinçlisiniz.';
+            } else if (percentage >= 60) {
+                message = 'İyi! Su tasarrufu konusunda bilginiz var, ancak daha da geliştirebilirsiniz.';
+            } else {
+                message = 'Su tasarrufu konusunda daha fazla bilgi edinmeniz gerekiyor.';
+            }
+            
+            document.getElementById('quizMessage').textContent = message;
+        }
+
+        function restartQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            document.getElementById('quizContainer').style.display = 'block';
+            document.getElementById('quizResult').style.display = 'none';
+            document.getElementById('startBtn').style.display = 'inline-block';
+            document.getElementById('quizQuestion').style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>
